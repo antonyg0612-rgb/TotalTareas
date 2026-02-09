@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<!--
+Created using JS Bin
+http://jsbin.com
+
+Copyright (c) 2026 by anonymous (http://jsbin.com/lumudogeki/1/edit)
+
+Released under the MIT license: http://jsbin.mit-license.org
+-->
+<meta name="robots" content="noindex">
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>JS Bin</title>
+</head>
+<body>
+  <script>
+    
+    var dia = parseInt(prompt("Ingrese el día de nacimiento:"));
+    var mes = parseInt(prompt("Ingrese el mes de nacimiento en numero:"));
+    var signo = "";
+
+    if ((mes == 1 && dia >= 21) || (mes == 2 && dia <= 19)) {
+        signo = "Acuario";
+    } else if ((mes == 2 && dia >= 19) || (mes == 3 && dia <= 20)) {
+        signo = "Piscis";
+    } else if ((mes == 3 && dia >= 21) || (mes == 4 && dia <= 19)) {
+        signo = "Aries";
+    } else if ((mes == 4 && dia >= 20) || (mes == 5 && dia <= 20)) {
+        signo = "Tauro";
+    } else if ((mes == 5 && dia >= 21) || (mes == 6 && dia <= 20)) {
+        signo = "Géminis";
+    } else if ((mes == 6 && dia >= 21) || (mes == 7 && dia <= 22)) {
+        signo = "Cáncer";
+    } else if ((mes == 7 && dia >= 23) || (mes == 8 && dia <= 22)) {
+        signo = "Leo";
+    } else if ((mes == 8 && dia >= 23) || (mes == 9 && dia <= 22)) {
+        signo = "Virgo";
+    } else if ((mes == 9 && dia >= 23) || (mes == 10 && dia <= 22)) {
+        signo = "Libra";
+    } else if ((mes == 10 && dia >= 23) || (mes == 11 && dia <= 21)) {
+        signo = "Escorpio";
+    } else if ((mes == 11 && dia >= 22) || (mes == 12 && dia <= 21)) {
+        signo = "Sagitario";
+    } else if ((mes == 12 && dia >= 22) || (mes == 1 && dia <= 19)) {
+        signo = "Capricornio";
+    } else {
+        signo = "Fecha inválida";
+    }
+
+    alert("Su signo zodiacal es: " + signo);
+  </script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015" integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ==" data-cf-beacon='{"version":"2024.11.0","token":"480c9d8468c44ad3bed3c74fbcc6d6f3","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>
